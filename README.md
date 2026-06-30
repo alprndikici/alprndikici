@@ -1,6 +1,5 @@
 ![Hi there, I'm Alperen Animated Banner](path/to/your/animated_banner.gif)
-<!--
-**alprndikici/alprndikici** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 I am an **Information Technology** student and a passionate developer focused on building secure, scalable, and efficient digital solutions. I enjoy diving deep into technical challenges, managing community-driven projects, and continuous learning.
 
