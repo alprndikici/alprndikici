@@ -1,37 +1,29 @@
-![Hi there, I'm Alperen Animated Banner](path/to/your/animated_banner.gif)
+# 👋 Hi there, I'm Alperen!
 
-
-I am an **Information Technology** student and a passionate developer focused on building secure, scalable, and efficient digital solutions. I enjoy diving deep into technical challenges, managing community-driven projects, and continuous learning.
-
----
-
-## 🚀 About Me
-
-- 🎓 **Education:** Information Technology Student at **NJIT (New Jersey Institute of Technology)**. Proud Honors Graduate from **Bergen Community College** (GPA: 3.84).
-- 🔐 **Interests:** Deeply interested in **Cloud Computing** and **Cybersecurity**. Currently preparing for professional certifications (AWS, CompTIA, Azure) and seeking Summer 2027 internships.
-- 💼 **Leadership & Community:** 
-  - **Microsoft Learn Student Ambassador** (Community Skiller Path) - Driving technical training and empowerment within the student community.
-  - Alumnus Editor at *The Bergen Torch*, managing the Life, Health & Technology section.
-  - Member of the **Phi Theta Kappa** Honor Society.
+I am an **Information Technology** student at the **New Jersey Institute of Technology (NJIT)**. With a strong academic background and a passion for technology, I am constantly exploring new tools and frameworks.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Languages & Tools & Frameworks & Abilities
 
-### 💻 Programming & Tools
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-### 🎨 Design & Editing
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Adobe After Effects](https://img.shields.io/badge/adobe%20after%20effects-%239999FF.svg?style=for-the-badge&logo=adobe%20after%20effects&logoColor=white)
+![Adobe Lightroom](https://img.shields.io/badge/adobe%20lightroom-%2331A8FF.svg?style=for-the-badge&logo=adobe%20lightroom&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
+
 
 ## 📬 Connect with Me
 
-Let's collaborate, talk tech, or connect professionally!
+I'm always available for exciting discussions!
 
 - 🌐 **Personal Website:** [alperendikici.com](https://www.alperendikici.com/)
-- 💼 **LinkedIn:** [linkedin.com/in/your-username](https://www.linkedin.com/in/your-username)
+- 💼 **LinkedIn:** www.linkedin.com/in/alperen-dikici-39b8a71b8
