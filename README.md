@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Alperen!
 
-I am an **Information Technology** student at the **New Jersey Institute of Technology (NJIT)**. With a strong academic background and a passion for technology, I am constantly exploring new tools and frameworks.
+I am an **Information Technology** student at the **New Jersey Institute of Technology (NJIT)**. With a strong academic background and a passion for technology, I am constantly exploring new tools and frameworks
 
 ---
 
@@ -17,6 +17,17 @@ I am an **Information Technology** student at the **New Jersey Institute of Tech
 ![Adobe After Effects](https://img.shields.io/badge/adobe%20after%20effects-%239999FF.svg?style=for-the-badge&logo=adobe%20after%20effects&logoColor=white)
 ![Adobe Lightroom](https://img.shields.io/badge/adobe%20lightroom-%2331A8FF.svg?style=for-the-badge&logo=adobe%20lightroom&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+
+---
+
+
+## 📬 Connect with Me
+
+I'm always available for exciting discussions!
+
+- 🌐 **Personal Website:** [alperendikici.com](https://www.alperendikici.com/)
+- 💼 **LinkedIn:** www.linkedin.com/in/alperen-dikici-39b8a71b8
+
 
 ---
 
