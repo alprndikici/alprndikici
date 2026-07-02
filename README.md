@@ -27,14 +27,3 @@ I'm always available for exciting discussions!
 
 - 🌐 **Personal Website:** [alperendikici.com](https://www.alperendikici.com/)
 - 💼 **LinkedIn:** www.linkedin.com/in/alperen-dikici-39b8a71b8
-
-
----
-
-
-## 📬 Connect with Me
-
-I'm always available for exciting discussions!
-
-- 🌐 **Personal Website:** [alperendikici.com](https://www.alperendikici.com/)
-- 💼 **LinkedIn:** www.linkedin.com/in/alperen-dikici-39b8a71b8
